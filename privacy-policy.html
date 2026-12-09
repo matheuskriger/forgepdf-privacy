@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ForgePDF — Política de Privacidade / Privacy Policy / Política de Privacidad</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #faf8f8;
+      --card: #ffffff;
+      --text: #1c1b1b;
+      --muted: #5a5252;
+      --accent: #b72821;
+      --border: #e6dddd;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141213;
+        --card: #1e1a1b;
+        --text: #f3ecec;
+        --muted: #b8aaaa;
+        --accent: #ef6c64;
+        --border: #332a2c;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 18px 56px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 16px;
+    }
+    h1 { font-size: 1.5rem; margin: 0; }
+    .lang-tabs {
+      display: flex;
+      gap: 8px;
+    }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 7px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 22px;
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin-top: 24px;
+      margin-bottom: 8px;
+      color: var(--accent);
+    }
+    h2:first-child { margin-top: 0; }
+    p, li { color: var(--text); }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 18px;
+    }
+    a { color: var(--accent); }
+    .hidden { display: none; }
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="badge">PDF</div>
+        <h1>ForgePDF</h1>
+      </div>
+      <div class="lang-tabs" role="tablist">
+        <button class="lang-btn active" data-lang="pt" onclick="setLang('pt')">Português</button>
+        <button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
+        <button class="lang-btn" data-lang="es" onclick="setLang('es')">Español</button>
+      </div>
+    </header>
+
+    <!-- PORTUGUÊS -->
+    <article id="lang-pt" class="card">
+      <h2>Política de Privacidade — ForgePDF</h2>
+      <p class="meta">Última atualização: 08 de dezembro de 2026 • Pacote: <code>com.mkdev.forgepdf</code> • Desenvolvedor: Matheus Kriger (MK Dev)</p>
+
+      <p>A sua privacidade é prioridade no <strong>ForgePDF</strong>. Esta Política de Privacidade explica como o aplicativo lida com seus documentos, permissões, anúncios e compras no app.</p>
+
+      <h2>1. Processamento 100% local (offline) de arquivos</h2>
+      <p>Todas as operações de PDF — incluindo juntar, dividir, organizar, girar, excluir, duplicar, comprimir, converter (imagens, Word, Excel, PowerPoint e TXT), editar, assinar, proteger, desbloquear, OCR, comparar, PDF/A e redação definitiva — são executadas <strong>exclusivamente no seu dispositivo</strong>.</p>
+      <ul>
+        <li>O ForgePDF <strong>não envia, não armazena e não compartilha</strong> seus arquivos PDF, imagens ou textos com servidores externos.</li>
+        <li>O aplicativo acessa apenas os arquivos que você seleciona explicitamente pelo seletor nativo do Android (Storage Access Framework).</li>
+        <li>Não exigimos criação de conta, login, nome ou endereço de e-mail para usar o aplicativo.</li>
+      </ul>
+
+      <h2>2. Anúncios (Google AdMob e Google UMP)</h2>
+      <p>Na versão gratuita, o ForgePDF exibe anúncios por meio do <strong>Google AdMob</strong> (Google Mobile Ads SDK). Para entregar anúncios relevantes, evitar fraudes e medir desempenho, o SDK do Google pode coletar automaticamente:</p>
+      <ul>
+        <li>Identificador de publicidade do Android (<code>AD_ID</code>) e identificadores de dispositivo;</li>
+        <li>Endereço IP e localização aproximada derivada do IP;</li>
+        <li>Interações com anúncios e dados de diagnóstico/falhas do SDK.</li>
+      </ul>
+      <p>Utilizamos a plataforma <strong>Google User Messaging Platform (UMP)</strong> para solicitar consentimento de privacidade (LGPD/GDPR) quando aplicável. Você pode gerenciar ou redefinir seu ID de publicidade a qualquer momento em <em>Configurações do Android → Privacidade → Anúncios</em>.</p>
+      <p>Para saber mais sobre como o Google usa dados em anúncios, consulte a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>.</p>
+
+      <h2>3. Compras no app (Google Play Billing)</h2>
+      <p>O ForgePDF oferece uma compra única vitalícia opcional (<strong>"Sem anúncios"</strong>) processada exclusivamente pelo <strong>Google Play Billing</strong>. O aplicativo não recebe nem armazena dados de cartão de crédito ou informações bancárias — apenas consulta o status da licença junto à Google Play para desativar permanentemente todos os anúncios.</p>
+
+      <h2>4. Privacidade de crianças</h2>
+      <p>O ForgePDF é um utilitário de produtividade voltado ao público geral e não é direcionado a crianças menores de 13 anos. Não coletamos intencionalmente dados pessoais de crianças.</p>
+
+      <h2>5. Retenção e exclusão de dados</h2>
+      <p>Como o ForgePDF não mantém servidores próprios nem contas de usuário, todos os arquivos temporários e preferências (tema, idioma e favoritos) permanecem apenas no seu dispositivo e podem ser removidos a qualquer momento limpando os dados do app ou desinstalando o aplicativo.</p>
+
+      <h2>6. Alterações e contato</h2>
+      <p>Esta política pode ser atualizada periodicamente para refletir melhorias do aplicativo ou requisitos legais. Para suporte ou dúvidas sobre privacidade, utilize o contato do desenvolvedor listado na página oficial do <strong>ForgePDF</strong> na Google Play Store.</p>
+    </article>
+
+    <!-- ENGLISH -->
+    <article id="lang-en" class="card hidden">
+      <h2>Privacy Policy — ForgePDF</h2>
+      <p class="meta">Last updated: December 8, 2026 • Package: <code>com.mkdev.forgepdf</code> • Developer: Matheus Kriger (MK Dev)</p>
+
+      <p>Your privacy is a core priority in <strong>ForgePDF</strong>. This Privacy Policy explains how the app handles your documents, permissions, advertisements, and in-app purchases.</p>
+
+      <h2>1. 100% On-Device (Offline) File Processing</h2>
+      <p>All PDF operations — including merge, split, organize, rotate, delete, duplicate, compress, convert (images, Word, Excel, PowerPoint, and TXT), edit, sign, protect, unlock, OCR, compare, PDF/A, and permanent redaction — run <strong>strictly locally on your device</strong>.</p>
+      <ul>
+        <li>ForgePDF <strong>does not upload, store, or transmit</strong> your PDFs, images, or text to external servers.</li>
+        <li>The app only accesses files you explicitly pick through Android's native Storage Access Framework (SAF).</li>
+        <li>No user account, login, name, or email is required to use ForgePDF.</li>
+      </ul>
+
+      <h2>2. Advertising (Google AdMob &amp; Google UMP)</h2>
+      <p>The free version of ForgePDF displays ads via <strong>Google AdMob</strong> (Google Mobile Ads SDK). To serve ads, prevent fraud, and measure ad performance, Google's SDK may automatically collect:</p>
+      <ul>
+        <li>Android Advertising ID (<code>AD_ID</code>) and device identifiers;</li>
+        <li>IP address and approximate IP-based location;</li>
+        <li>Ad interactions and SDK crash/diagnostic data.</li>
+      </ul>
+      <p>We use <strong>Google User Messaging Platform (UMP)</strong> to request user privacy consent where required (such as GDPR/LGPD). You can reset or delete your Advertising ID anytime in <em>Android Settings → Privacy → Ads</em>.</p>
+      <p>Learn more in <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+
+      <h2>3. In-App Purchases (Google Play Billing)</h2>
+      <p>ForgePDF offers an optional one-time lifetime purchase (<strong>"Remove Ads"</strong>) processed securely through <strong>Google Play Billing</strong>. ForgePDF never receives or stores payment card details; it only verifies entitlement status with Google Play to permanently disable all ads.</p>
+
+      <h2>4. Children's Privacy</h2>
+      <p>ForgePDF is a general-audience productivity utility and is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+
+      <h2>5. Data Retention &amp; Deletion</h2>
+      <p>Because ForgePDF does not operate external servers or user accounts, all temporary files and preferences (theme, language, favorites) remain solely on your device and are deleted when you clear app data or uninstall the app.</p>
+
+      <h2>6. Updates &amp; Contact</h2>
+      <p>This policy may be updated periodically to reflect app improvements or legal requirements. For support or privacy inquiries, please use the developer contact listed on the official <strong>ForgePDF</strong> Google Play Store page.</p>
+    </article>
+
+    <!-- ESPAÑOL -->
+    <article id="lang-es" class="card hidden">
+      <h2>Política de Privacidad — ForgePDF</h2>
+      <p class="meta">Última actualización: 8 de diciembre de 2026 • Paquete: <code>com.mkdev.forgepdf</code> • Desarrollador: Matheus Kriger (MK Dev)</p>
+
+      <p>Tu privacidad es una prioridad en <strong>ForgePDF</strong>. Esta Política de Privacidad explica cómo la aplicación maneja tus documentos, permisos, anuncios y compras dentro de la app.</p>
+
+      <h2>1. Procesamiento 100% local (sin conexión) de archivos</h2>
+      <p>Todas las operaciones de PDF — incluyendo unir, dividir, organizar, rotar, eliminar, duplicar, comprimir, convertir (imágenes, Word, Excel, PowerPoint y TXT), editar, firmar, proteger, desbloquear, OCR, comparar, PDF/A y censura definitiva — se ejecutan <strong>exclusivamente en tu dispositivo</strong>.</p>
+      <ul>
+        <li>ForgePDF <strong>no sube, almacena ni comparte</strong> tus PDF, imágenes o textos con servidores externos.</li>
+        <li>La aplicación solo accede a los archivos que seleccionas explícitamente mediante el selector nativo de Android (Storage Access Framework).</li>
+        <li>No solicitamos creación de cuenta, inicio de sesión, nombre ni correo electrónico para usar la app.</li>
+      </ul>
+
+      <h2>2. Publicidad (Google AdMob y Google UMP)</h2>
+      <p>En la versión gratuita, ForgePDF muestra anuncios mediante <strong>Google AdMob</strong> (Google Mobile Ads SDK). Para mostrar anuncios, prevenir fraudes y medir rendimiento, el SDK de Google puede recopilar automáticamente:</p>
+      <ul>
+        <li>ID de publicidad de Android (<code>AD_ID</code>) e identificadores del dispositivo;</li>
+        <li>Dirección IP y ubicación aproximada basada en la IP;</li>
+        <li>Interacciones con anuncios y datos de diagnóstico o fallos del SDK.</li>
+      </ul>
+      <p>Utilizamos <strong>Google User Messaging Platform (UMP)</strong> para solicitar el consentimiento de privacidad cuando corresponde (GDPR/LGPD). Puedes restablecer o eliminar tu ID de publicidad en cualquier momento en <em>Ajustes de Android → Privacidad → Anuncios</em>.</p>
+      <p>Consulta más información en la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidad de Google</a>.</p>
+
+      <h2>3. Compras en la app (Google Play Billing)</h2>
+      <p>ForgePDF ofrece una compra única vitalicia opcional (<strong>"Sin anuncios"</strong>) procesada de forma segura mediante <strong>Google Play Billing</strong>. ForgePDF nunca recibe ni almacena datos de tarjetas bancarias; solo verifica el estado de la compra en Google Play para desactivar permanentemente todos los anuncios.</p>
+
+      <h2>4. Privacidad de menores</h2>
+      <p>ForgePDF es una herramienta de productividad para público general y no está dirigida a menores de 13 años. No recopilamos conscientemente datos personales de menores.</p>
+
+      <h2>5. Retención y eliminación de datos</h2>
+      <p>Dado que ForgePDF no utiliza servidores propios ni cuentas de usuario, todos los archivos temporales y preferencias (tema, idioma y favoritos) permanecen únicamente en tu dispositivo y se eliminan al borrar los datos de la app o desinstalarla.</p>
+
+      <h2>6. Cambios y contacto</h2>
+      <p>Esta política puede actualizarse periódicamente para reflejar mejoras o requisitos legales. Para soporte o consultas sobre privacidad, utiliza el contacto del desarrollador indicado en la página oficial de <strong>ForgePDF</strong> en Google Play Store.</p>
+    </article>
+
+    <footer>
+      © 2026 ForgePDF — Matheus Kriger (MK Dev)
+    </footer>
+  </div>
+
+  <script>
+    function setLang(code) {
+      ['pt', 'en', 'es'].forEach(function (l) {
+        document.getElementById('lang-' + l).classList.toggle('hidden', l !== code);
+      });
+      document.querySelectorAll('.lang-btn').forEach(function (btn) {
+        btn.classList.toggle('active', btn.getAttribute('data-lang') === code);
+      });
+      document.documentElement.lang = code === 'pt' ? 'pt-BR' : code;
+    }
+    (function initLang() {
+      var nav = (navigator.language || 'en').toLowerCase().slice(0, 2);
+      if (nav === 'pt' || nav === 'es' || nav === 'en') setLang(nav);
+      else setLang('en');
+    })();
+  </script>
+</body>
+</html>
